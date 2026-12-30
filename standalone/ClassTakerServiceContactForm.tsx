@@ -11,8 +11,8 @@
  */
 import { useState, type ChangeEvent, type CSSProperties, type FormEvent } from "react";
 
-// TODO: replace YOUR-DOMAIN with the deployed URL of the contact-API project
-const API_URL = "https://YOUR-DOMAIN/api/classtakerservice-contact";
+// API of the contact-API project deployed on Vercel
+const API_URL = "https://contact-a-pi-one.vercel.app/api/classtakerservice-contact";
 
 interface FormData {
   name: string;
