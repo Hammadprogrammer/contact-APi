@@ -25,7 +25,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop links */}
-        <div className="hidden md:flex items-center gap-2">
+        <div className="hidden lg:flex items-center gap-2">
           {links.map((link) => (
             <Link key={link.href} href={link.href} className={linkClass(link.href)}>
               {link.name}
@@ -37,7 +37,7 @@ export default function Navbar() {
         <button
           type="button"
           onClick={() => setOpen(!open)}
-          className="md:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100"
+          className="lg:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100"
           aria-label="Toggle menu"
           aria-expanded={open}
         >
@@ -53,7 +53,7 @@ export default function Navbar() {
 
       {/* Mobile links */}
       {open && (
-        <div className="md:hidden border-t border-gray-200 px-4 py-3 flex flex-col gap-1">
+        <div className="lg:hidden border-t border-gray-200 px-4 py-3 flex flex-col gap-1">
           {links.map((link) => (
             <Link
               key={link.href}

@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Contact Forms",
-  description: "Contact forms for Hire Class Buddy, All Exam Help and Exam Support Online",
+  description: "Contact forms for Hire Class Buddy, All Exam Help, Exam Support Online and Class Taker Service",
 };
 
 export default function RootLayout({

@@ -22,4 +22,9 @@ export const contactForms: ContactFormLink[] = [
     href: "/examsupportonline-contact",
     description: "Contact: name, email, phone and an optional message.",
   },
+  {
+    name: "Class Taker Service",
+    href: "/classtakerservice-contact",
+    description: "Contact: name, email, phone and an optional message.",
+  },
 ];
