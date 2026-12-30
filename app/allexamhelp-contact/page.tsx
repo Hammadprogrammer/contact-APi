@@ -49,7 +49,7 @@ export default function AllExamHelpContact() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100 p-4">
+    <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center bg-gray-100 p-4">
       <form onSubmit={handleSubmit} className="flex flex-col gap-4 w-full max-w-md p-8 bg-white shadow-xl rounded-2xl">
         <div className="text-center mb-4">
           <h1 className="text-3xl font-extrabold text-blue-600">All Exam Help</h1>

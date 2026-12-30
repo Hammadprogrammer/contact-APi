@@ -1,0 +1,20 @@
+// Single source of truth for every contact form in the app.
+// Add a new entry here and it shows up in the navbar and on the home page.
+export interface ContactFormLink {
+  name: string;
+  href: string;
+  description: string;
+}
+
+export const contactForms: ContactFormLink[] = [
+  {
+    name: "Hire Class Buddy",
+    href: "/hireclassbuddy-contact",
+    description: "Student inquiries: full name, email, WhatsApp, task type and message.",
+  },
+  {
+    name: "All Exam Help",
+    href: "/allexamhelp-contact",
+    description: "General contact: name, email, phone and message.",
+  },
+];

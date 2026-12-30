@@ -25,8 +25,9 @@ export async function POST(req: NextRequest) {
     });
 
     const recipients = [
-      "info@allexamhelp.com",
-      "Syedukasha96@gmail.com"
+      // "info@allexamhelp.com",
+      // "Syedukasha96@gmail.com"
+       "hammadzahid221@gmail.com"
     ];
 
     await transporter.sendMail({

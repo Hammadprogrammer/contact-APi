@@ -2,18 +2,42 @@ import { NextRequest, NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 
 export async function POST(req: NextRequest) {
+  let data: unknown;
+
   try {
-    const data = await req.json();
-    const { fullName, email, whatsapp, taskType, message } = data;
+    data = await req.json();
+  } catch {
+    return NextResponse.json(
+      { message: "Request body must contain valid JSON" },
+      { status: 400 }
+    );
+  }
 
-    // VALIDATION: Ab sirf zaroori fields check honge
-    if (!fullName || !email || !whatsapp) {
-      return NextResponse.json(
-        { message: "Full Name, Email, and WhatsApp are required" },
-        { status: 400 }
-      );
-    }
+  if (typeof data !== "object" || data === null || Array.isArray(data)) {
+    return NextResponse.json(
+      { message: "Request body must be a JSON object" },
+      { status: 400 }
+    );
+  }
 
+  const { fullName, email, whatsapp, taskType, message } =
+    data as Record<string, unknown>;
+
+  if (
+    typeof fullName !== "string" ||
+    !fullName.trim() ||
+    typeof email !== "string" ||
+    !email.trim() ||
+    typeof whatsapp !== "string" ||
+    !whatsapp.trim()
+  ) {
+    return NextResponse.json(
+      { message: "Full Name, Email, and WhatsApp are required" },
+      { status: 400 }
+    );
+  }
+
+  try {
     const transporter = nodemailer.createTransport({
       host: "smtp.gmail.com",
       port: 465,
@@ -25,8 +49,9 @@ export async function POST(req: NextRequest) {
     });
 
     const recipients = [
-      "info@hireclassbuddy.com",
-      "Syedukasha96@gmail.com"
+      // "info@hireclassbuddy.com",
+      // "Syedukasha96@gmail.com"
+      "hammadzahid221@gmail.com"
     ];
 
     await transporter.sendMail({
