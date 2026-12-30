@@ -17,4 +17,9 @@ export const contactForms: ContactFormLink[] = [
     href: "/allexamhelp-contact",
     description: "General contact: name, email, phone and message.",
   },
+  {
+    name: "Exam Support Online",
+    href: "/examsupportonline-contact",
+    description: "Contact: name, email, phone and an optional message.",
+  },
 ];
