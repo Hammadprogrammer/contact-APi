@@ -32,4 +32,9 @@ export const contactForms: ContactFormLink[] = [
     href: "/alphafusion-contact",
     description: "Project brief: name, email, company, service, budget, timeline and project details.",
   },
+  {
+    name: "Online Course Helper",
+    href: "/onlinecoursehelper-contact",
+    description: "Contact: name, email, phone and an optional message.",
+  },
 ];
